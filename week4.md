@@ -4,3 +4,5 @@ http://scharkin.github.io/coursera-test/assignment4
 https://tplau.github.io/coursera-test/angularjs_module4_solution/#/categories
 - and another one similar
 https://ravichandanmahadev.github.io/Module4Assignment/#/
+- love this one's style design
+https://masergiu.github.io/angularjs-coursera/assignments/assignment4/index.html#/
