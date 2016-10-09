@@ -1,0 +1,4 @@
+by reading this work, i realized i might have misunderstood the requirement of the `menudataservice` part
+http://scharkin.github.io/coursera-test/assignment4
+ a cleaner implementation.
+https://tplau.github.io/coursera-test/angularjs_module4_solution/#/categories
