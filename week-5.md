@@ -9,3 +9,7 @@ and by reading this code i realized
 http://angrysquirrel.herokuapp.com/menu_items/A1.json
 I could only retrieve the specific item from backend.  didn't know that before.
 also a clean code
+
+this is the best implementation I saw, I mean it's layout and the implementation.
+It also have quick response time
+https://jamesantonthompson.github.io/AngularJS-assignment-5/index.html
